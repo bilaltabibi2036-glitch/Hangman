@@ -7,10 +7,9 @@ word_list = [
     "developer", "algorithm", "database", "network", "software",
     "javascript", "terminal", "operator", "boolean", "library"
 ]
-
 # ---------------------- ASCII ART ----------------------
 hangman_art = [
-    # 0 wrong guesses
+    # 0 wrong guess
     """
   +---+
   |   |
