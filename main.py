@@ -1,5 +1,5 @@
+# WELLCOME 
 import random
-
 # ---------------------- WORD LIST ----------------------
 word_list = [
     "python", "programming", "hangman", "computer", "keyboard",
@@ -156,7 +156,6 @@ def play_hangman():
         play_hangman()
     else:
         print("\nThanks for playing! 👋\n")
-
 
 # ---------------------- RUN ----------------------
 play_hangman()
